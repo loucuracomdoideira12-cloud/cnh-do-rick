@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="apple-touch-icon" href="/icon.png">
+<title>Portal do condutor</title>
+<link rel="stylesheet" href="estilo-1.css"><noscript>
+    <link rel="stylesheet" href="estilo-2.css">
+</noscript>
+<link rel="stylesheet" href="estilo-3.css">
+<link rel="stylesheet" href="estilo-4.css">
+<link rel="stylesheet" href="estilo-5.css">
+<link rel="stylesheet" href="estilo-6.css">
+<link rel="stylesheet" href="estilo-7.css">
+<main>
+    <header><button id="back" hidden aria-label="Voltar">‹</button>
+        <h1 id="heading">INSERIR CHAVE DE ACESSO</h1><svg id="bell" hidden aria-hidden="true" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path
+                d="M12 2a1.6 1.6 0 0 1 1.6 1.6A7 7 0 0 1 19 10.4v4l2 3v1H3v-1l2-3v-4a7 7 0 0 1 5.4-6.8A1.6 1.6 0 0 1 12 2zm-2.4 18h4.8a2.4 2.4 0 0 1-4.8 0z" />
+        </svg><b id="avatar" hidden>J</b>
+    </header>
+    <section id="login">
+        <form id="form">
+            <h2>Digite a sua chave de acesso</h2>
+            <div class="fields"><label for="key">Chave de acesso</label>
+                <div class="entry"><input id="key" required pattern="1010" type="password" inputmode="numeric"
+                        maxlength="4" autocomplete="off"><button class="eye" type="button" id="eye"
+                        aria-label="Mostrar chave">◉</button></div><noscript>
+                    <link rel="stylesheet" href="estilo-8.css"><a class="primary" id="nativeEntry"
+                        href="#panel">ENTRAR</a>
+                </noscript><a class="primary" id="alwaysEntry" href="#panel"
+                    style="display:block;text-align:center;text-decoration:none">ENTRAR</a><button type="button"
+                    class="help" id="hint"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                        <path fill-rule="evenodd"
+                            d="M14.9 1a8.1 8.1 0 0 0-7.5 11.2L1 18.6V23h4.4l1.4-1.4v-2.3h2.3l1.5-1.5v-1.6l1.2-1.2A8.1 8.1 0 1 0 14.9 1zm2.7 3.4a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6z" />
+                    </svg>ESQUECI A CHAVE DE ACESSO</button>
+                <p id="msg" aria-live="polite"></p>
+            </div>
+        </form>
+    </section>
+    <section id="panel" class="cards" hidden>
+        <nav class="offlineNav dashboardStatic"><a class="tile staticTile"
+                href="#driver"><strong>CONDUTOR</strong><span>Gerencie sua<br><b>habilitação</b></span><svg
+                    viewBox="0 0 32 32" aria-hidden="true">
+                    <path fill="currentColor" d="M4 17l3-9h18l3 9v9h-4v-3H8v3H4zm4-2h16l-2-5H10z" />
+                </svg></a><a class="tile staticTile" href="#driver"><strong>VEÍCULOS</strong><span>Acesso ao
+                    <b>CRLV-e</b>,<br>venda digital</span><svg viewBox="0 0 32 32" aria-hidden="true">
+                    <path fill="currentColor" d="M4 17l3-9h18l3 9v9h-4v-3H8v3H4zm4-2h16l-2-5H10z" />
+                </svg></a><a class="tile staticTile" href="#driver"><strong>INFRAÇÕES</strong><span>Visualize e pague
+                    infrações<br>com até <b>40% de desconto</b></span><svg viewBox="0 0 32 32" aria-hidden="true">
+                    <path fill="currentColor" d="M4 17l3-9h18l3 9v9h-4v-3H8v3H4zm4-2h16l-2-5H10z" />
+                </svg></a><a class="tile staticTile" href="#driver"><strong>EDUCAÇÃO</strong><span>Conheça
+                    nossa<br><b>plataforma de cursos</b></span><svg viewBox="0 0 32 32" aria-hidden="true">
+                    <path fill="currentColor" d="M4 17l3-9h18l3 9v9h-4v-3H8v3H4zm4-2h16l-2-5H10z" />
+                </svg></a></nav>
+    </section>
+    <section id="license" hidden>
+        <nav class="offlineNav"><a href="#driver">‹ Voltar</a></nav>
+        <p class="verify">Verifique autenticidade do QR Code com o app <u>Vio</u></p>
+        <div id="gallery" tabindex="0" aria-label="Galeria de quatro imagens">
+            <div class="slidePage">
+                <figure><img alt="Cartão de Rodrigo Rodrigues Fernandes" src="imagens/frente.jpeg">
+                    
+                </figure>
+                <div class="pageDots" aria-label="Imagem 1 de 4"><b></b><i></i><i></i><i></i></div>
+            </div>
+            <div class="slidePage">
+                <figure><img alt="Categorias e observações" src="imagens/verso.jpeg">
+                    
+                </figure>
+                <div class="pageDots" aria-label="Imagem 2 de 4"><i></i><b></b><i></i><i></i></div>
+            </div>
+            <div class="slidePage">
+                <figure><img alt="Legenda dos campos" src="imagens/legenda.jpeg">
+                    
+                </figure>
+                <div class="pageDots" aria-label="Imagem 3 de 4"><i></i><i></i><b></b><i></i></div>
+            </div>
+            <div class="slidePage">
+                <figure><img alt="QR Code" src="imagens/qr.png">
+                    
+                </figure>
+                <div class="pageDots" aria-label="Imagem 4 de 4"><i></i><i></i><i></i><b></b></div>
+            </div>
+        </div>
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <details>
+            <summary class="actionrow"><svg aria-hidden="true" viewBox="0 0 24 24">
+                    <path fill-rule="evenodd"
+                        d="M2 3h20v18H2z M6 8a2 2 0 1 0 4 0 2 2 0 1 0-4 0 M4 16h8q0-6-4-5t-4 5 M14 8h6V6h-6z M14 12h5v-2h-5z" />
+                </svg>Histórico de emissões da CNH</summary>
+            <p>Emissão exibida no cartão · 04/03/2026</p>
+        </details>
+        <div class="actionrow"><svg aria-hidden="true" viewBox="0 0 24 24">
+                <path fill-rule="evenodd" d="M3 1h10l5 5v5h-3V7h-4V3H6v17h9v-3h3v5H3z M12 12h6V9l5 5-5 5v-4h-6z" />
+            </svg>Exportar</div>
+        <div class="actionrow"><svg aria-hidden="true" viewBox="0 0 24 24">
+                <path fill-rule="evenodd" d="M3 5h6l1-2h4l1 2h6v3H3z M5 10h14l-1 12H6z" />
+            </svg>Remover</div>
+        <div class="actionrow"><svg aria-hidden="true" viewBox="0 0 24 24">
+                <path fill-rule="evenodd" d="M7 2h10l4 4v13H7z M9 4v13h10V7l-3-3z M3 7h2v14h11v2H3z" />
+            </svg>Copiar QR Code</div>
+    </section>
+    <section id="detail" hidden>
+        <article><small id="tag"></small>
+            <h2 id="title"></h2>
+            <p id="copy"></p><button class="primary" id="next"></button>
+        </article>
+    </section>
+    <section id="driver" hidden>
+        <article>
+            <h2>Informações do Condutor</h2>
+            <dl>
+                <div class="wide">
+                    <dt>Nome</dt>
+                    <dd>Rodrigo Rodrigues Fernandes</dd>
+                </div>
+                <div>
+                    <dt>CPF</dt>
+                    <dd>***.797.051-**</dd>
+                </div>
+                <div>
+                    <dt>Sexo</dt>
+                    <dd>MASCULINO</dd>
+                </div>
+                <div>
+                    <dt>Categoria</dt>
+                    <dd>B</dd>
+                </div>
+                <div>
+                    <dt>UF de Emissão</dt>
+                    <dd>GO</dd>
+                </div>
+                <div>
+                    <dt>Data de Validade</dt>
+                    <dd>27/09/2034</dd>
+                </div>
+                <div>
+                    <dt>Data de Emissão</dt>
+                    <dd>04/03/2026</dd>
+                </div>
+                <div class="wide">
+                    <dt>Número de Segurança CNH</dt>
+                    <dd>***********</dd>
+                </div>
+            </dl>
+        </article>
+        <div class="services"></div>
+        <nav class="offlineNav serviceStatic"><a href="#license"><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" fill-rule="evenodd"
+                        d="M2 4h20v16H2z M5 8a2 2 0 1 0 4 0 2 2 0 1 0-4 0 M4 16h7q0-6-4-5t-3 5 M13 8h6V6h-6z M13 12h6v-2h-6z" />
+                </svg>CNH</a><a href="#driver"><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" fill-rule="evenodd"
+                        d="M3 3h5l-1 10h2l1-10h5l2 8a7 7 0 0 0-7 9H1z M23 17a6 6 0 1 1-12 0 6 6 0 0 1 12 0zm-9 0 2.5 2.5 4-5-1-1-3 4-1.5-1.5z" />
+                </svg>SERVIÇOS PARA CNH</a><a href="#driver"><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" fill-rule="evenodd"
+                        d="M16 6a4 4 0 1 1-8 0 4 4 0 1 1 8 0 M4 19q0-8 8-8t8 8h-3q0-6-5-6t-5 6z M15 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0" />
+                </svg>CADASTRO POSITIVO</a><a href="#driver"><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" fill-rule="evenodd"
+                        d="M23 12a11 11 0 1 1-22 0 11 11 0 1 1 22 0zm-2 0a9 9 0 1 0-18 0 9 9 0 1 0 18 0z M8 6h8v2h-6v3h5v2h-5v3h6v2H8z" />
+                </svg>CREDENCIAL DE ESTACIONAMENTO</a></nav>
+    </section>
+    <footer>
+        <div id="partners"><span class="serpro"><i></i>Serpro</span><span class="cnh">CNH<small>DO
+                    BRASIL</small></span><span class="ministry">MINISTÉRIO DOS<br> TRANSPORTES</span><span
+                class="gov">GOVERNO DO<b>BRASIL</b><small>DO LADO DO POVO BRASILEIRO</small></span></div>
+        
+    </footer>
+</main>
+<script src="app.js"></script>
+
+</html>

@@ -1,0 +1,8 @@
+
+#nativeEntry{display:block;text-align:center;text-decoration:none;margin-top:6px}
+#form .primary:not(#nativeEntry),#form .eye,#hint{display:none}
+#key:invalid~#nativeEntry{display:none}
+body:has(#panel:target) #login,body:has(#driver:target) #login,body:has(#license:target) #login{display:none}
+#panel:target,#driver:target,#license:target{display:block!important}
+.offlineNav{display:grid;gap:14px}.offlineNav a{display:block;text-decoration:none;color:#164e99;background:white;border-radius:9px;padding:17px;font-weight:700}.offlineNav a.tile{background:#00a85e;color:white}
+body:has(:target) #heading{font-size:0}body:has(:target) #heading:before{font-size:16px}body:has(#panel:target) #heading:before{content:"LUCAS SANTOS GOUVEIA"}body:has(#driver:target) #heading:before{content:"CONDUTOR"}body:has(#license:target) #heading:before{content:"HABILITAÇÃO"}

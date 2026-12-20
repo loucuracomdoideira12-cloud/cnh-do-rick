@@ -1,0 +1,1 @@
+#nativeEntry{display:none!important}#alwaysEntry{display:block!important}#panel:target,#driver:target,#license:target{display:block!important}body:has(#panel:target) #login,body:has(#driver:target) #login,body:has(#license:target) #login{display:none}.offlineNav{display:grid;gap:14px}
